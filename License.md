@@ -1,4 +1,4 @@
-The ConeAdaptationToolbox is Copyright (c) ConeAdaptationToolbox Team
+The ConeAdaptationToolbox is Copyright (c) 2012, The Cone Adaptation Toolbox Team
 
 ***
 
