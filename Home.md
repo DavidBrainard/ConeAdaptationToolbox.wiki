@@ -1,4 +1,4 @@
-###Welcome to the ConeAdaptationToolbox wiki!
+###Welcome to the ConeAdaptationToolbox Wiki!
 
 ###Overview
 The Cone Adaptation Toolbox is a set of Matlab routines designed to calculate the responses of human cones in response to light.  In particular, the toolbox focusses on implementing models of cone adaptation.
